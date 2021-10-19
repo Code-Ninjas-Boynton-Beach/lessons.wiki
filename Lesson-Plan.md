@@ -1,4 +1,4 @@
-Day 1 - Hello Coding Club!
+## Day 1 - Hello Coding Club!
 
 * Variables
   * Strings
